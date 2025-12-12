@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<rss version="2.0">
+  <channel>
+    <title>Mi Primer RSS</title>
+    <link>https://midominio.com</link>
+    <description>Este es mi primer RSS creado para pruebas.</description>
+    <language>es-es</language>
+    <item>
+      <title>Primer artículo</title>
+      <link>https://midominio.com/articulo1</link>
+      <description>Este es el contenido de mi primer artículo.</description>
+    </item>
+    <item>
+      <title>Segundo artículo</title>
+      <link>https://midominio.com/articulo2</link>
+      <description>Otro artículo de prueba para mi RSS.</description>
+    </item>
+  </channel>
+</rss>
